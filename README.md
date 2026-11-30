@@ -2619,7 +2619,7 @@ body{font-family:'Inter',sans-serif;font-size:12px;color:var(--t1);background:va
       <div class="fb-title">Parts Planning Hub</div>
       <div class="fb-sub">Planning Intelligence Platform · Renault Geely do Brasil</div>
     </div>
-    <div class="fb-meta">Gerado em <strong>30/11/2026</strong><br>Monitor <strong>30/11/2026</strong> · Listas <strong>18/11/2026</strong> · Obsoletos <strong>30/11/2026</strong> · TCF <strong>18/11/2026</strong> · Cart.Rede <strong>30/11/2026</strong> · Disponib. <strong>30/11/2026</strong></div>
+    <div class="fb-meta">Gerado em <strong>30/11/2026</strong><br>Monitor <strong>30/11/2026</strong> · Listas <strong>30/11/2026</strong> · Obsoletos <strong>30/11/2026</strong> · TCF <strong>18/11/2026</strong> · Cart.Rede <strong>30/11/2026</strong> · Disponib. <strong>30/11/2026</strong></div>
   </div>
 </div>
 
