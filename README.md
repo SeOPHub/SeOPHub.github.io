@@ -259,7 +259,7 @@ body{font-family:'Inter',sans-serif;font-size:12px;color:var(--t1);background:va
 
 <div class="wrap">
   <div class="main">
-    <div class="warn">⚠ 1 linhas da LPIS sem aplicação (col E) — fora do dashboard.</div>
+    
 
     <div id="ws-legacy" class="ws active">
     <div class="page-title">Legacy Care</div>
